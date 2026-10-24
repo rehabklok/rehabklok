@@ -2,8 +2,6 @@
 
  ![profileviews](https://komarev.com/ghpvc/?username=srehabklok&style=plastic&label=drummers+&color=8B0000&abbreviated=true)
 
-![Image](https://i.postimg.cc/j5YhKNg1/25804.png)
-
 
 
 
